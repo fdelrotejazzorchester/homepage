@@ -91,13 +91,16 @@
   const sections = [...tabBtns].map(b => document.getElementById(b.dataset.target)).filter(Boolean);
   const navH = () => document.getElementById('navbar')?.offsetHeight || 72;
 
-  window.addEventListener('scroll', () => {
-    let current = sections[0];
+  const updateActiveTab = () => {
+    let current = null;
     sections.forEach(sec => {
       if (window.scrollY >= sec.offsetTop - navH() - 40) current = sec;
     });
     tabBtns.forEach(b => b.classList.toggle('active', b.dataset.target === current?.id));
-  }, { passive: true });
+  };
+
+  window.addEventListener('scroll', updateActiveTab, { passive: true });
+  updateActiveTab();
 })();
 
 /* ---- Contact form (mailto) ---- */

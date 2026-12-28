@@ -27,16 +27,22 @@
   <div class="page-hero">
     <div>
       <h1 class="section-title" style="margin-bottom:0;">Members</h1>
-      <p>The Orchestra — 24 Players, One Voice</p>
+      <p>The Orchestra — 22 Players + Guests</p>
     </div>
   </div>
 
   <section class="section">
     <div class="container">
 
+      <!-- Guests (JSONから動的生成) -->
+      <div id="guests" class="members-section guests-section">
+        <h2>Guests</h2>
+        <div class="members-grid" id="grid-guests"></div>
+      </div>
+
       <!-- Tab bar -->
       <div class="tab-bar" role="navigation" aria-label="セクションナビ">
-        <button class="tab-btn active" data-target="saxophone">Saxophone</button>
+        <button class="tab-btn" data-target="saxophone">Saxophone</button>
         <button class="tab-btn" data-target="trumpet">Trumpet</button>
         <button class="tab-btn" data-target="trombone">Trombone</button>
         <button class="tab-btn" data-target="rhythm">Rhythm</button>
@@ -105,24 +111,44 @@
       .then(r => r.json())
       .then(data => {
         const sections = ['saxophone', 'trumpet', 'trombone', 'rhythm'];
+        const guestGrid = document.getElementById('grid-guests');
+        const guestSection = document.getElementById('guests');
+        const isGuest = member => /\bguest\b/i.test(member.role || '');
+        const cardHTML = (member, dir, extraClass = '') => {
+          const photo = member.photo
+            ? `<img src="${member.photo}" alt="${member.name}" style="width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:16px;">`
+            : `<div class="dummy-img" style="aspect-ratio:1;margin-bottom:16px;">[ Photo ]</div>`;
+          return `
+            <div class="card ${dir}${extraClass ? ' ' + extraClass : ''}">
+              ${photo}
+              <p class="role">${member.role}</p>
+              <h3>${member.name}</h3>
+              <p style="font-size:.85rem;color:var(--gray);">${member.bio}</p>
+            </div>
+          `;
+        };
+
+        let guestCount = 0;
         sections.forEach(section => {
           const grid = document.getElementById('grid-' + section);
           if (!grid) return;
-          data[section].forEach((member, i) => {
-            const dir = i % 2 === 0 ? 'slide-left' : 'slide-right';
-            const photo = member.photo
-              ? `<img src="${member.photo}" alt="${member.name}" style="width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:16px;">`
-              : `<div class="dummy-img" style="aspect-ratio:1;margin-bottom:16px;">[ Photo ]</div>`;
-            grid.insertAdjacentHTML('beforeend', `
-              <div class="card ${dir}">
-                ${photo}
-                <p class="role">${member.role}</p>
-                <h3>${member.name}</h3>
-                <p style="font-size:.85rem;color:var(--gray);">${member.bio}</p>
-              </div>
-            `);
+          let memberIndex = 0;
+          (data[section] || []).forEach(member => {
+            if (isGuest(member)) {
+              if (guestGrid) {
+                const dir = guestCount % 2 === 0 ? 'slide-left' : 'slide-right';
+                guestGrid.insertAdjacentHTML('beforeend', cardHTML(member, dir, 'card--guest'));
+                guestCount++;
+              }
+              return;
+            }
+            const dir = memberIndex % 2 === 0 ? 'slide-left' : 'slide-right';
+            grid.insertAdjacentHTML('beforeend', cardHTML(member, dir));
+            memberIndex++;
           });
         });
+
+        if (guestSection && guestCount === 0) guestSection.style.display = 'none';
 
         // カード生成後にアニメーション監視を再実行
         const observer = new IntersectionObserver((entries) => {

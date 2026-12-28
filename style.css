@@ -377,6 +377,45 @@ h1, h2, h3, h4 { font-family: var(--font-serif); color: var(--gold); }
   gap: 28px;
 }
 
+/* ---- Guests ---- */
+.guests-section {
+  padding: 28px 24px 32px;
+  margin-bottom: 56px;
+  border: 1px solid rgba(201,168,76,.3);
+  background:
+    linear-gradient(135deg, rgba(139,26,26,.22), rgba(20,20,20,.4) 55%),
+    var(--dark);
+}
+
+.guests-section .members-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card--guest {
+  position: relative;
+  border-color: rgba(201,168,76,.55);
+  border-top-color: var(--gold);
+  background: linear-gradient(180deg, rgba(201,168,76,.10), var(--dark) 45%);
+}
+
+.card--guest:hover {
+  box-shadow: 0 12px 40px rgba(201,168,76,.18);
+}
+
+.card--guest::after {
+  content: 'GUEST';
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 3px 8px;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  line-height: 1.4;
+  color: var(--black);
+  background: var(--gold);
+}
+
 /* Slide-in animation */
 .slide-left  { opacity: 0; transform: translateX(-50px); transition: opacity .6s, transform .6s; }
 .slide-right { opacity: 0; transform: translateX( 50px); transition: opacity .6s, transform .6s; }
