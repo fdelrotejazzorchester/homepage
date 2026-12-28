@@ -126,6 +126,3 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
-
-> このサイトに含まれるすべての人名・バンド名・楽曲名・会場名は架空のものであり、
-> 実在する個人・団体・作品とは一切関係ありません。
