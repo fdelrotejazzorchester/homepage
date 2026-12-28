@@ -1,130 +1,135 @@
 {
   "saxophone": [
     {
-      "name": "Vael Korshen",
+      "name": "No Name",
       "role": "Alto Saxophone / Soprano Saxophone / Concert Master",
-      "bio": "バンドの創設者にして音楽監督。深夜の空気を一音に凝縮する即興スタイルで、ライブごとに異なる表情を見せる。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Vael Korshen",
+      "name": "No Name",
       "role": "Alto Saxophone",
-      "bio": "バンドの創設者にして音楽監督。深夜の空気を一音に凝縮する即興スタイルで、ライブごとに異なる表情を見せる。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Vael Korshen",
+      "name": "山口唯菜",
       "role": "Alto Saxophone / Tenor Saxophone",
-      "bio": "Y.バンドの創設者にして音楽監督。深夜の空気を一音に凝縮する即興スタイルで、ライブごとに異なる表情を見せる。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Mirel Dunbach",
+      "name": "影山大祐",
       "role": "Tenor Saxophone / Guest",
-      "bio": "テナーサックスの太い音色でアンサンブルの中心を支える。クラシック音楽の訓練を経てジャズに転向した異色のキャリアを持つ。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Mirel Dunbach",
+      "name": "奥田和樹",
       "role": "Tenor Saxophone",
-      "bio": "テナーサックスの太い音色でアンサンブルの中心を支える。クラシック音楽の訓練を経てジャズに転向した異色のキャリアを持つ。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Sorla Weist",
+      "name": "M.K.",
       "role": "Baritone Saxophone",
-      "bio": "バリトンの重低音でサウンドの底板を形成。ソロでは想像を超えるスピードと軽さを発揮する。"
+      "bio": "Coming Soon..."
     }
   ],
   "trumpet": [
     {
-      "name": "Aldric Fenne",
+      "name": "No Name",
       "role": "Trumpet / Band Mistress",
-      "bio": "ハイノートの圧倒的なコントロールで知られるリードトランペット。ブラスセクション全体のダイナミクスを一手に操る。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Clemen Rovar",
+      "name": "大野裕矢",
       "role": "Trumpet / Guest",
-      "bio": "ハーモニーの番人。リードを際立たせる絶妙なサポートラインを構築し、アンサンブルの厚みを決定づける。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Clemen Rovar",
+      "name": "喜多紀行",
       "role": "Trumpet",
-      "bio": "ハーモニーの番人。リードを際立たせる絶妙なサポートラインを構築し、アンサンブルの厚みを決定づける。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Clemen Rovar",
+      "name": "エリック",
       "role": "Trumpet",
-      "bio": "ハーモニーの番人。リードを際立たせる絶妙なサポートラインを構築し、アンサンブルの厚みを決定づける。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Clemen Rovar",
+      "name": "No Name",
       "role": "Trumpet",
-      "bio": "ハーモニーの番人。リードを際立たせる絶妙なサポートラインを構築し、アンサンブルの厚みを決定づける。"
+      "bio": "Coming Soon..."
     }
   ],
   "trombone": [
     {
-      "name": "Brando Kell",
+      "name": "No Name",
       "role": "Trombone",
-      "bio": "グリッサンドを武器に持つリードトロンボーン。スライドの滑らかさは「液体の金属」とも評される。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Leva Mortsen",
+      "name": "No Name",
       "role": "Trombone",
-      "bio": "低域を担当しながらもセクションのハーモナイザー的役割を担う。プレイの精度と忍耐力はオーケストラ随一。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Leva Mortsen",
+      "name": "No Name",
       "role": "Trombone",
-      "bio": "低域を担当しながらもセクションのハーモナイザー的役割を担う。プレイの精度と忍耐力はオーケストラ随一。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Leva Mortsen",
+      "name": "No Name",
       "role": "Trombone",
-      "bio": "低域を担当しながらもセクションのハーモナイザー的役割を担う。プレイの精度と忍耐力はオーケストラ随一。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Leva Mortsen",
+      "name": "かんあみ",
       "role": "Trombone",
-      "bio": "低域を担当しながらもセクションのハーモナイザー的役割を担う。プレイの精度と忍耐力はオーケストラ随一。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Dovan Streich",
+      "name": "No Name",
       "role": "Bass Trombone",
-      "bio": "バストロンボーンの重厚な低音でリズムセクションとブラスを繋ぐ架け橋。その音圧は床から身体に伝わると言われる。"
+      "bio": "Coming Soon..."
     }
   ],
   "rhythm": [
     {
-      "name": "Irena Valkoff",
+      "name": "伊藤颯志",
       "role": "Piano / Secretary-General",
-      "bio": "コンポーザーとしても活動する鍵盤奏者。楽曲の骨格を設計しながら即興のスペースを巧みに開ける戦略的プレイヤー。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Irena Valkoff",
+      "name": "No Name",
       "role": "Piano",
-      "bio": "コンポーザーとしても活動する鍵盤奏者。楽曲の骨格を設計しながら即興のスペースを巧みに開ける戦略的プレイヤー。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Irena Valkoff",
+      "name": "No Name",
       "role": "Piano",
-      "bio": "コンポーザーとしても活動する鍵盤奏者。楽曲の骨格を設計しながら即興のスペースを巧みに開ける戦略的プレイヤー。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Silas Morvek",
+      "name": "久保颯大",
       "role": "Guitar",
-      "bio": "カッティングとコンピングを使い分け、ビッグバンドの隙間を縫ってバンドサウンドに奥行きを加える。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Tauro Feldman",
+      "name": "No Name",
+      "role": "Bass / Guest",
+      "bio": "Coming Soon..."
+    },
+    {
+      "name": "No Name",
       "role": "Bass",
-      "bio": "ウォーキングベースの達人。重心の低いグルーヴでステージ全体の揺れを決定する。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Genzo Rawick",
+      "name": "しん",
       "role": "Drums",
-      "bio": "ブラシワークからヘヴィなキックまで幅広い表現を持つドラマー。バンドの時計針であり心臓でもある。"
+      "bio": "Coming Soon..."
     },
     {
-      "name": "Genzo Rawick",
+      "name": "そえさん",
       "role": "Drums",
-      "bio": "ブラシワークからヘヴィなキックまで幅広い表現を持つドラマー。バンドの時計針であり心臓でもある。"
+      "bio": "Coming Soon..."
     }
   ]
 }
